@@ -16,7 +16,7 @@ I'm a Python developer passionate about building practical desktop applications,
 
 ## 🚀 Featured Projects
 
-### 1. [2-Link Robotic Arm Kinematics Simulator](https://github.com)
+### 1. [2-Link Robotic Arm Kinematics Simulator](https://github.com/ArmouredAvngr/Robot_Arm)
 An interactive Tkinter robotics simulator modeling a 2-DOF planar robotic arm with real-time Forward Kinematics sliders (`-180°` to `180°`) and Inverse Kinematics click-and-drag cursor tracking solved via the Law of Cosines, complete with a dashed `220 px` workspace boundary and reachability clamping.
 * **Key Tech:** `Python`, `Tkinter`, `math` (Kinematics & Trigonometry), `PyInstaller`
 
