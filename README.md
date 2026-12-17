@@ -25,7 +25,7 @@ An interactive Tkinter robotics simulator modeling a 2-DOF planar robotic arm wi
 An interactive Tkinter desktop application that procedurally generates 50 FPS animated gears from scratch using polar-to-Cartesian trigonometry, with live controls for tooth count, speed, gear size, and tooth length, plus one-click CAD-ready `.svg` export.
 * **Key Tech:** `Python`, `Tkinter`, `math` (Trigonometry), `SVG`, `PyInstaller`
 
-### 3. [Password Strength & Entropy Auditor]([https://github.com/ArmouredAvngr/Password_Strength_Checker])
+### 3. [Password Strength & Entropy Auditor](https://github.com/ArmouredAvngr/Password_Strength_Checker)
 A zero-dependency Python security utility that evaluates password resilience using information theory, dynamically detecting character pools to compute Shannon bit entropy ($E = L \times \log_2(R)$) and estimating brute-force crack times against offline GPU rigs.
 * **Key Tech:** `Python`, `math` (Information Theory & Logarithms), `string`
 
